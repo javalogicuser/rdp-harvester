@@ -45,13 +45,13 @@ This tool is designed for authorized security assessments and penetration testin
 ### One-Line Installation
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/yourusername/rdp-harvester/main/install.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/javalogicuser/rdp-harvester/main/install.sh | sudo bash
 ```
 
 ### Manual Installation
 
 ```bash
-git clone https://github.com/yourusername/rdp-harvester.git
+git clone https://github.com/javalogicuser/rdp-harvester.git
 cd rdp-harvester
 sudo chmod +x install.sh
 sudo ./install.sh
@@ -408,9 +408,9 @@ Copyright (c) 2025 RDP-Harvester Contributors
 
 ## 📧 Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/rdp-harvester/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/rdp-harvester/discussions)
-- **Security**: Report vulnerabilities via [GitHub Security Advisories](https://github.com/yourusername/rdp-harvester/security/advisories)
+- **Issues**: [GitHub Issues](https://github.com/javalogicuser/rdp-harvester/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/javalogicuser/rdp-harvester/discussions)
+- **Security**: Report vulnerabilities via [GitHub Security Advisories](https://github.com/javalogicuser/rdp-harvester/security/advisories)
 
 ---
 
@@ -418,7 +418,7 @@ Copyright (c) 2025 RDP-Harvester Contributors
 
 ```bash
 # INSTALL
-curl -sSL https://raw.githubusercontent.com/yourusername/rdp-harvester/main/install.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/javalogicuser/rdp-harvester/main/install.sh | sudo bash
 
 # CONFIGURE
 nano /opt/rdp-harvest/config/targets.txt      # Add targets
