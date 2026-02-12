@@ -14,13 +14,13 @@ Get RDP-Harvester up and running in 5 minutes.
 ### Option 1: One-Line Install (Recommended)
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/yourusername/rdp-harvester/main/install.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/javalogicuser/rdp-harvester/main/install.sh | sudo bash
 ```
 
 ### Option 2: Manual Install
 
 ```bash
-git clone https://github.com/yourusername/rdp-harvester.git
+git clone https://github.com/javalogicuser/rdp-harvester.git
 cd rdp-harvester
 sudo chmod +x install.sh
 sudo ./install.sh
@@ -251,6 +251,6 @@ watch -n 5 cat /opt/rdp-harvest/credentials/CRITICAL_FINDINGS.txt
 
 ## Support
 
-- Issues: [GitHub Issues](https://github.com/yourusername/rdp-harvester/issues)
+- Issues: [GitHub Issues](https://github.com/javalogicuser/rdp-harvester/issues)
 - Docs: [Documentation](../README.md)
 - Security: [Security Policy](../SECURITY.md)
