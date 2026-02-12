@@ -18,7 +18,7 @@ We release security updates for the following versions:
 
 We use GitHub's private security advisory feature:
 
-1. Go to the [Security Advisories page](https://github.com/yourusername/rdp-harvester/security/advisories)
+1. Go to the [Security Advisories page](https://github.com/javalogicuser/rdp-harvester/security/advisories)
 2. Click "Report a vulnerability"
 3. Fill out the form with:
    - **Description**: Clear description of the vulnerability
@@ -263,7 +263,7 @@ Security researchers who have helped improve RDP-Harvester:
 ## Contact
 
 - **Security Team**: security@yourdomain.com
-- **GitHub Security**: https://github.com/yourusername/rdp-harvester/security/advisories
+- **GitHub Security**: https://github.com/javalogicuser/rdp-harvester/security/advisories
 - **PGP Key**: [Link to key]
 
 ---
