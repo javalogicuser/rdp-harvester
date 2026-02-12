@@ -309,8 +309,8 @@ docs(readme): Update installation instructions
 
 ## Questions?
 
-- **General questions**: [GitHub Discussions](https://github.com/yourusername/rdp-harvester/discussions)
-- **Bug reports**: [GitHub Issues](https://github.com/yourusername/rdp-harvester/issues)
+- **General questions**: [GitHub Discussions](https://github.com/javalogicuser/rdp-harvester/discussions)
+- **Bug reports**: [GitHub Issues](https://github.com/javalogicuser/rdp-harvester/issues)
 - **Security issues**: See [SECURITY.md](SECURITY.md)
 
 ## Recognition
