@@ -1,0 +1,96 @@
+# RDP Harvest Configuration File
+# Location: /opt/rdp-harvest/config/harvest.conf
+
+# ==========================================
+# Network Settings
+# ==========================================
+
+# Network interface for MITM attacks
+# Find yours with: ip link show
+INTERFACE="eth0"
+
+# Target file location
+TARGETS_FILE="/opt/rdp-harvest/config/targets.txt"
+
+# ==========================================
+# Domain Controller Settings
+# ==========================================
+
+# Domain Controller IP for credential testing
+DC_IP="192.168.2.135"
+
+# Target domain name
+DOMAIN="mmc.corps"
+
+# ==========================================
+# Storage Settings
+# ==========================================
+
+# Maximum PCAP file size (MB) before rotation
+# Recommended: 50 (prevents huge files)
+MAX_PCAP_SIZE_MB=50
+
+# Automatically compress old PCAPs with gzip
+# Recommended: true (saves ~90% disk space)
+COMPRESS_PCAPS=true
+
+# Days to keep PCAP files before deletion
+# Recommended: 3-7 (depending on engagement length)
+PCAP_RETENTION_DAYS=7
+
+# ==========================================
+# Exploitation Settings
+# ==========================================
+
+# Automatically exploit valid credentials (RBCD → DCSync)
+# WARNING: Creates computer accounts, runs DCSync
+# Recommended: false (manual exploitation safer)
+# Set to true only for unattended operations with client approval
+AUTO_EXPLOIT=false
+
+# ==========================================
+# Operation Schedule
+# ==========================================
+
+# Business hours for automated operation
+# 24-hour format
+START_HOUR=7   # 7 AM
+END_HOUR=18    # 6 PM
+
+# ==========================================
+# Configuration Profiles
+# ==========================================
+
+# PROFILE 1: Conservative (Law Firm, High Security)
+# AUTO_EXPLOIT=false
+# COMPRESS_PCAPS=true
+# PCAP_RETENTION_DAYS=3
+# MAX_PCAP_SIZE_MB=10
+
+# PROFILE 2: Balanced (Standard Corporate)
+# AUTO_EXPLOIT=false
+# COMPRESS_PCAPS=true
+# PCAP_RETENTION_DAYS=7
+# MAX_PCAP_SIZE_MB=50
+
+# PROFILE 3: Aggressive (Unattended, Pre-Approved)
+# AUTO_EXPLOIT=true
+# COMPRESS_PCAPS=true
+# PCAP_RETENTION_DAYS=7
+# MAX_PCAP_SIZE_MB=50
+
+# ==========================================
+# Advanced Settings (Optional)
+# ==========================================
+
+# Custom password list for credential testing
+# CUSTOM_PASSWORDS="/path/to/passwords.txt"
+
+# Notification email (requires mail setup)
+# NOTIFY_EMAIL="pentester@example.com"
+
+# Maximum simultaneous MITM targets
+# MAX_MITM_TARGETS=50
+
+# Bettercap verbosity (true/false)
+# BETTERCAP_VERBOSE=false

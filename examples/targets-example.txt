@@ -1,0 +1,75 @@
+# RDP Targets - Example Configuration
+# One IP address or subnet per line
+# Lines starting with # are comments
+
+# ==========================================
+# Example 1: Individual IP Addresses
+# ==========================================
+
+# Domain Controller
+192.168.2.135
+
+# File Server
+192.168.2.50
+
+# Web Server
+192.168.3.100
+
+# ==========================================
+# Example 2: Subnet Ranges
+# ==========================================
+
+# Main office network
+192.168.2.0/24
+
+# Executive floor
+192.168.3.0/24
+
+# IT department
+192.168.4.0/24
+
+# Server VLAN
+10.10.10.0/24
+
+# ==========================================
+# Example 3: Mixed Configuration
+# ==========================================
+
+# Critical servers (specific IPs)
+192.168.2.135  # DC01
+192.168.2.136  # DC02
+192.168.2.50   # File server
+
+# General subnets
+192.168.10.0/24  # Building A
+192.168.11.0/24  # Building B
+
+# Remote offices
+172.16.1.0/24    # Branch office 1
+172.16.2.0/24    # Branch office 2
+
+# ==========================================
+# Example 4: Organized by Department
+# ==========================================
+
+# Finance (high value targets)
+192.168.100.0/24
+
+# HR
+192.168.101.0/24
+
+# Engineering  
+192.168.102.0/24
+
+# Guest network (lower priority)
+172.17.1.0/24
+
+# ==========================================
+# Tips
+# ==========================================
+
+# 1. Start with smaller subnets for testing
+# 2. Add high-value targets as individual IPs
+# 3. Use comments to document what each range is
+# 4. Remove or comment out ranges not in scope
+# 5. Verify all targets are authorized before running
